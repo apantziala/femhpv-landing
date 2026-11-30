@@ -21,10 +21,12 @@ Clinical & Technical Overview: Summarizes the embedded medical protocols and the
 Project Structure
 
 femhpv-landing/
-├── index.html       # Semantic HTML structure
-├── style.css        # Custom styling, responsive grids & lightbox
-├── script.js        # Clinical guideline calculator & lightbox logic
-└── images/          # Application screenshots
+
+├──  index.html       
+├──  style.css        
+├──  script.js        
+└──  images/  
+
     ├── home.JPG
     ├── guide.JPG
     ├── learning.JPG
